@@ -1,0 +1,4 @@
+[build]
+  base = "Financial Habiter/Financial-Habit-Builder-Wealth-Growth-Tracker/frontend"
+  command = "npm run build"
+  publish = "dist"

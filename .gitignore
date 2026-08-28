@@ -1,0 +1,9 @@
+# Local Git metadata backups
+**/.git-nested-backup/
+
+# Dependencies
+**/node_modules/
+
+# Environment files
+**/.env
+**/.env.*
