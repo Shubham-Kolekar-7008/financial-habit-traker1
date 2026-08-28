@@ -1,0 +1,10 @@
+{
+  "name": "financial-habit-builder",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix Financial-Habit-Builder-Wealth-Growth-Tracker/frontend run dev",
+    "start": "npm --prefix Financial-Habit-Builder-Wealth-Growth-Tracker/backend start",
+    "dev:frontend": "npm --prefix Financial-Habit-Builder-Wealth-Growth-Tracker/frontend run dev",
+    "dev:backend": "npm --prefix Financial-Habit-Builder-Wealth-Growth-Tracker/backend start"
+  }
+}
